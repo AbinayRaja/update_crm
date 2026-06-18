@@ -1,0 +1,12 @@
+diff --git a/node_modules/react-native-gifted-chat/lib/Actions.js b/node_modules/react-native-gifted-chat/lib/Actions.js
+index 5f9ad79..eb01b9c 100644
+--- a/node_modules/react-native-gifted-chat/lib/Actions.js
++++ b/node_modules/react-native-gifted-chat/lib/Actions.js
+@@ -1,6 +1,5 @@
+ import React, { useCallback } from 'react';
+-import { StyleSheet, View, } from 'react-native';
+-import { Text } from 'react-native-gesture-handler';
++import { StyleSheet, View, Text, } from 'react-native';
+ import { Color } from './Color';
+ import { TouchableOpacity } from './components/TouchableOpacity';
+ import { useChatContext } from './GiftedChatContext';

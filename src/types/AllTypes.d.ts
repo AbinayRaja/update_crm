@@ -1,0 +1,11 @@
+declare module '*.png';
+declare module '*.jpeg';
+declare module '*.gif';
+declare module 'react-native-video-controls';
+declare module 'react-native-track-player';
+declare module 'react-native-audio';
+declare module 'react-native-gifted-chat';
+declare module 'react-native-file-selector';
+declare module 'react-native-text-avatar';
+declare module 'react-native-mime-types';
+// declare module 'react-native-scan-barcode';

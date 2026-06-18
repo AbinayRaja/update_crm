@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "744996360638",
+    "project_id": "yourfarm-crm-app",
+    "storage_bucket": "yourfarm-crm-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:744996360638:android:a00c8c695403a78cd0e9ef",
+        "android_client_info": {
+          "package_name": "com.yourfarmadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwufgd9iNzUGw3jBpI47ufOCHdt2yPSpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

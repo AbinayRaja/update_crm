@@ -1,0 +1,33 @@
+const Color = {
+  primaryLoader: '#2e7d32',
+  secondaryLoader: '#ffffff',
+  primaryText: '#2e7d32',
+  secondaryText: '#ffffff',
+  primaryButton: '#2e7d32',
+  lineColor: '#2e7d32',
+  disableText: '#a5d6a7',
+  lightText: '#ffffff',
+  primary: '#2e7d32',
+  secondary: '#ffffff',
+  error: '#ff0000',
+  darkColor: '#000000',
+  badgeColor: '#616161',
+  badgeTime: '#757575',
+  direct_treatment: '#512DA8BF',
+  bot_treatment: '#FF5722',
+  consultation: '#FFC107',
+  open: '#4CAF50',
+  new_farm: '#7B1FA2',
+  type_requested: '#5D4037',
+  image_requested: '#E91E63',
+  oddColor: '#FFC107',
+  evenColor: '#FF5722',
+  caseCancel: '#ff0000',
+  iconColor: '#2e7d32',
+  dt_english: '#546e7a',
+  deals: '#92cfff',
+  doctor: '#855599ff',
+
+};
+
+export default Color;

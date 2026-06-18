@@ -1,0 +1,3 @@
+export const STORE_AUTH_TOKEN = 'STORE_AUTH_TOKEN';
+export const STORE_AUTH_DATA = 'STORE_AUTH_DATA';
+export const CLEAR_ALL_DATA = 'CLEAR_ALL_DATA';
